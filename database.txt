@@ -1,0 +1,9 @@
+arun file1.txt 2
+boy file2.txt 1
+car file3.txt 1
+car file2.txt 1
+car file1.txt 1
+dream file3.txt 1
+drive file2.txt 1
+drive file1.txt 1
+enjoy file3.txt 1
